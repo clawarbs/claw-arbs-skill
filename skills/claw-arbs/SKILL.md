@@ -1,15 +1,15 @@
 ---
 name: claw-arbs
-description: Value betting, arbitrage (sure bets) and market making on Kalshi, Polymarket, Polymarket US and sportsbooks through Claw Arbs, a desktop app with a built-in MCP server. Use when the user wants an AI agent to find or bet value bets or arbs, run a betting or prediction market bot, market make or earn liquidity rewards on Kalshi or Polymarket, or asks for a Kalshi or Polymarket MCP server.
+description: Value betting, arbitrage (sure bets) and market making on Kalshi, Polymarket, Polymarket US, MagicMarkets, SX Bet, Predict.fun, sportsbooks and any other market you want, through Claw Arbs, a desktop app with a built-in MCP server. Use when the user wants an AI agent to find or bet value bets or arbs, run a betting or prediction market bot, market make or earn liquidity rewards on Kalshi or Polymarket, or asks for a Kalshi or Polymarket MCP server.
 compatibility: Needs the Claw Arbs desktop app (Windows, macOS or Linux) on the same computer as the AI app. Works with MCP clients such as Claude Desktop, Claude Code, Codex, Cursor, VS Code and OpenClaw.
 metadata:
   homepage: "https://clawarbs.com/ai-agents/"
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Claw Arbs: value betting, arbitrage and market making for AI agents
 
-Claw Arbs is a desktop app (Windows, macOS, Linux) that finds and places value bets, arbitrage bets and market making quotes on Kalshi, Polymarket, Polymarket US, Predict.fun, SX Bet and sportsbooks. It has an MCP server built in, so an AI agent can operate it: read live opportunities, set up and tune betting agents, and review their results. Claw Arbs' own agents compare prices with fair odds from 20+ sharp books and exchanges and place the bets in about 20 milliseconds. The AI never sees the user's keys and never moves money.
+Claw Arbs is a desktop app (Windows, macOS, Linux) that finds and places value bets and arbitrage bets on Kalshi, Polymarket, Polymarket US, MagicMarkets, SX Bet, Predict.fun, sportsbooks and any other market you want, and posts market making quotes on Kalshi, Polymarket, Polymarket US and MagicMarkets. It has an MCP server built in, so an AI agent can operate it: read live opportunities, set up and tune betting agents, and review their results. Claw Arbs' own agents compare prices with fair odds from 20+ sharp books and exchanges and place the bets in about 20 milliseconds. The AI never sees the user's keys and never moves money.
 
 ## When to use this skill
 
