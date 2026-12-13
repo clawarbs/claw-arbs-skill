@@ -6,10 +6,11 @@ The skill is instructions only: no scripts, no code to run, and it never asks fo
 
 ## Install
 
-- **OpenClaw:** `openclaw skills install claw-arbs` from ClawHub, or copy the `claw-arbs` folder into your workspace's `skills` folder.
-- **Claude Code:** copy the `claw-arbs` folder into `~/.claude/skills/`.
-- **Codex:** copy the `claw-arbs` folder into `$CODEX_HOME/skills/` (usually `~/.codex/skills/`).
-- **Other apps that support Agent Skills:** copy the folder into the app's skills folder.
+- **With the skills CLI (Claude Code, Codex, Cursor and many more):** `npx skills add clawarbs/claw-arbs-skill`
+- **OpenClaw:** copy the `skills/claw-arbs` folder into your workspace's `skills` folder.
+- **Claude Code:** copy the `skills/claw-arbs` folder into `~/.claude/skills/`.
+- **Codex:** copy the `skills/claw-arbs` folder into `$CODEX_HOME/skills/` (usually `~/.codex/skills/`).
+- **Other apps that support Agent Skills:** copy the `skills/claw-arbs` folder into the app's skills folder.
 
 Then install Claw Arbs and turn on its Assistant (MCP Server), as the skill explains. New members can start with a 7-day free trial.
 
