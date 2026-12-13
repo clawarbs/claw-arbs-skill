@@ -1,6 +1,6 @@
 # Claw Arbs skill for AI agents
 
-An [Agent Skill](https://agentskills.io/) that tells AI agents (OpenClaw, Claude, Codex and other apps that read `SKILL.md` files) when and how to use [Claw Arbs](https://clawarbs.com/ai-agents/) for value betting, arbitrage and market making on Kalshi, Polymarket, Polymarket US and sportsbooks.
+An [Agent Skill](https://agentskills.io/) that tells AI agents (OpenClaw, Claude, Codex and other apps that read `SKILL.md` files) when and how to use [Claw Arbs](https://clawarbs.com/ai-agents/) for value betting, arbitrage and market making on Kalshi, Polymarket, Polymarket US, MagicMarkets, SX Bet, Predict.fun, sportsbooks and any other market you want.
 
 The skill is instructions only: no scripts, no code to run, and it never asks for passwords or keys. The betting happens in the Claw Arbs desktop app, through the MCP server built into it. Every change your AI agent prepares waits for your approval in Claw Arbs, new agents start on paper, and the AI never sees your keys or moves your money.
 
